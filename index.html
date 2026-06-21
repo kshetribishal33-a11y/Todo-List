@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List · with time</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Simple Todo List</h1>
+    <p>Welcome to this ToDo List. Double click to edit the content.</p>
+
+<div class="container-box">
+    <!-- Box 1: Input -->
+    <div class="input-group">
+        <input type="text" id="todo-input" placeholder="Enter a todo…">
+        <div class="time-group">
+            <label>from</label>
+            <input type="time" id="start-time" value="09:00">
+            <span class="sep">—</span>
+            <label>to</label>
+            <input type="time" id="end-time" value="10:00">
+        </div>
+        <button id="add-btn">Add</button>
+    </div>
+
+    <!-- Box 2: Task List -->
+    <ul id="todo-list"></ul>
+
+    <!-- Box 3: Footer -->
+    <div class="footer-stats">
+        <div class="stats">
+            <span id="task-count">0</span> tasks · <span id="done-count">0</span> done
+        </div>
+        <button class="clear-done" id="clear-done-btn">🗑️ Clear done</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
